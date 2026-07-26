@@ -1,0 +1,1 @@
+SELECT * FROM orders WHERE amount BETWEEN 1000 AND 3000;
